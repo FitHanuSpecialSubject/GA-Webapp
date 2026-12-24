@@ -22,7 +22,11 @@ export default function Header() {
             className="app-name fw-semibold d-flex align-items-center"
             onClick={backToHome}
           >
-            <img src="/logo.svg" className="logo" alt="Logo" />
+            <img
+              src={`${import.meta.env.BASE_URL}logo.svg`}
+              className="logo"
+              alt="Logo"
+            />
             Game Theory & Matching Theory Solver
           </div>
           <div className="nav-item-container">

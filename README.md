@@ -53,6 +53,16 @@ npm run build
 
 The built files will be in the `dist` directory, ready to be deployed.
 
+### Changing the base URL
+
+Set `VITE_BASE_URL` in `.env` (default `/`) when the app is not served from the domain root, then rebuild:
+
+```bash
+VITE_BASE_URL=https://agta.hanu.edu.vn/app/special-subject-solver/
+```
+
+It is applied to JS/CSS/asset URLs and to the router. The web server must also serve `index.html` for unknown paths under this base.
+
 ## Available Scripts
 
 In the project directory, you can run:
